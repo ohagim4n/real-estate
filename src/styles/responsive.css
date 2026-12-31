@@ -1,0 +1,397 @@
+/* ==========================================================================
+   REAL NEST — RESPONSIVE BREAKPOINTS (1920px -> 320px)
+   ========================================================================== */
+
+/* Laptop / Medium Desktop (<= 1180px) */
+@media (max-width: 1180px) {
+  .search-fields-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .search-submit-btn {
+    grid-column: span 2;
+    width: 100%;
+  }
+
+  .feature-grid-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .listing-layout {
+    grid-template-columns: 270px minmax(0, 1fr);
+    gap: 24px;
+  }
+
+  .details-layout {
+    grid-template-columns: minmax(0, 1fr) 330px;
+    gap: 26px;
+  }
+
+  .amenities-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Tablet Landscape & Portrait (<= 1024px) */
+@media (max-width: 1024px) {
+  .nav-links,
+  .nav-actions .nav-login-btn,
+  .nav-actions .nav-register-btn {
+    display: none;
+  }
+
+  .nav-hamburger {
+    display: inline-flex;
+  }
+
+  .properties-grid,
+  .agents-grid,
+  .developments-grid,
+  .testimonials-grid,
+  .steps-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .property-card--list {
+    flex-direction: column;
+  }
+
+  .property-card--list .property-card-media {
+    width: 100%;
+    min-width: 0;
+    height: 240px;
+  }
+
+  .listing-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .mobile-filter-toggle {
+    display: inline-flex;
+  }
+
+  .filter-sidebar {
+    position: static;
+    display: none;
+  }
+
+  .filter-sidebar.is-open {
+    display: block;
+    margin-bottom: 12px;
+  }
+
+  .details-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .agent-sticky-card {
+    position: static;
+  }
+
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-main {
+    height: 390px;
+  }
+
+  .gallery-thumbs {
+    height: 110px;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: 1fr;
+  }
+
+  .split-grid-2,
+  .auth-shell {
+    grid-template-columns: 1fr;
+  }
+
+  .auth-visual {
+    min-height: 260px;
+  }
+
+  .cta-banner {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 48px 36px;
+  }
+}
+
+/* Tablet Small / Mobile Large (<= 768px) */
+@media (max-width: 768px) {
+  :root {
+    --nav-height: 72px;
+  }
+
+  .container {
+    padding-inline: 18px;
+  }
+
+  .section {
+    padding-block: 60px;
+  }
+
+  .section-header {
+    flex-direction: column;
+    align-items: flex-start;
+    margin-bottom: 30px;
+  }
+
+  .hero-section {
+    min-height: 640px;
+    padding-top: calc(var(--nav-height) + 28px);
+    padding-bottom: 125px;
+    border-bottom-left-radius: 26px;
+    border-bottom-right-radius: 26px;
+  }
+
+  .search-panel-anchor {
+    margin-top: -78px;
+  }
+
+  .floating-search-panel {
+    padding: 20px;
+    border-radius: 24px;
+  }
+
+  .search-fields-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .search-submit-btn {
+    grid-column: span 1;
+  }
+
+  .properties-grid,
+  .agents-grid,
+  .developments-grid,
+  .testimonials-grid,
+  .steps-grid,
+  .feature-grid-4,
+  .form-grid-2,
+  .specs-table,
+  .nearby-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .details-highlights {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .steps-surface {
+    padding: 36px 22px;
+    border-radius: 24px;
+  }
+
+  .details-card,
+  .form-card,
+  .auth-form-panel {
+    padding: 24px 20px;
+  }
+
+  .gallery-main {
+    height: 290px;
+    border-radius: 20px;
+  }
+
+  .gallery-thumbs {
+    height: 82px;
+    gap: 8px;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .site-footer {
+    padding-top: 52px;
+    padding-bottom: 92px;
+    border-top-left-radius: 26px;
+    border-top-right-radius: 26px;
+  }
+
+  /* Mobile Fixed Contact Button on Property Details */
+  .mobile-fixed-contact-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 900;
+    padding: 12px 18px;
+    background: rgba(255, 255, 255, 0.94);
+    backdrop-filter: blur(16px);
+    border-top: 1px solid var(--color-border-strong);
+    box-shadow: 0 -8px 28px rgba(23, 43, 58, 0.1);
+  }
+}
+
+/* Mobile Standard & Small (<= 480px down to 320px) */
+@media (max-width: 480px) {
+  .container {
+    padding-inline: 14px;
+  }
+
+  .hero-stats {
+    width: 100%;
+    padding: 14px 18px;
+    gap: 18px;
+  }
+
+  .hero-stat-divider {
+    display: none;
+  }
+
+  .search-tabs {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .search-tab-btn {
+    flex: 1;
+    padding: 9px 10px;
+    text-align: center;
+    font-size: 0.84rem;
+  }
+
+  .amenities-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .newsletter-form {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .newsletter-input {
+    flex: none;
+    width: 100%;
+    height: 46px;
+    padding: 0 18px;
+  }
+
+  .newsletter-form .btn {
+    width: 100%;
+  }
+
+  .cta-banner {
+    padding: 36px 22px;
+  }
+
+  .cta-banner-actions {
+    width: 100%;
+  }
+
+  .cta-banner-actions .btn {
+    width: 100%;
+  }
+
+  .listing-toolbar {
+    padding: 14px;
+    gap: 12px;
+  }
+
+  .toolbar-search {
+    min-width: 0;
+    flex: 1 1 100%;
+    width: 100%;
+  }
+
+  .toolbar-controls {
+    width: 100%;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  .toolbar-controls .filter-select {
+    flex: 1;
+    min-width: 0 !important;
+  }
+
+  .property-card-media {
+    height: 220px;
+  }
+
+  .property-card-badges {
+    top: 12px;
+    left: 12px;
+    right: 12px;
+    gap: 8px;
+  }
+
+  .property-card-badges-left {
+    gap: 6px;
+  }
+
+  .badge-glass,
+  .badge-rent-status {
+    padding: 5px 10px;
+    font-size: 0.7rem;
+  }
+
+  .property-card-price-tag {
+    bottom: 12px;
+    left: 12px;
+    padding: 6px 12px;
+    font-size: 0.88rem;
+  }
+
+  .property-card-body {
+    padding: 18px;
+    gap: 12px;
+  }
+
+  .property-card-specs {
+    gap: 8px;
+    padding-block: 12px;
+  }
+
+  .spec-chip {
+    font-size: 0.78rem;
+    min-width: 0;
+  }
+
+  .property-card-footer {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .property-card-price-inline {
+    font-size: 1.08rem;
+  }
+
+  .details-actions-bar {
+    width: 100%;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 360px) {
+  .brand-text {
+    font-size: 1.08rem;
+  }
+
+  .property-card-specs {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 6px;
+  }
+
+  .spec-chip {
+    font-size: 0.76rem;
+    gap: 4px;
+  }
+
+  .details-highlights {
+    grid-template-columns: 1fr;
+  }
+}
